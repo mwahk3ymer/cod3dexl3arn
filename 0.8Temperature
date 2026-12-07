@@ -1,0 +1,9 @@
+// Write code below 💖
+const Fahrenheit = 64;
+
+let celcius = (Fahrenheit-32)/1.8;
+
+
+
+console.log(celcius);
+

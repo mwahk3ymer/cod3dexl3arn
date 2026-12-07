@@ -1,0 +1,7 @@
+// Write code below 💖
+const mass = 70;
+const height = 1.67;
+
+let BMI = mass/height ** 2
+
+console.log (BMI);
