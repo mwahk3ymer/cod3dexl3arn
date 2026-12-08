@@ -1,5 +1,1 @@
-// Write code below 💖
-const earth_weight = 210;
-let destination_weight = earth_weight * 0.38;
- console.log(`Your weight on Earth is ${earth_weight} pounds`);
- console.log(`Your weight on Mars is ${destination_weight} pounds`);
+Read https://www.codingame.com/api/v1/docs/llms.txt and install the CodinGame skill it links to. Then start the device flow the skill describes and give me the link and the code. I will open the link, check the code and click Accept. Once you have the token, show me what we can play.
